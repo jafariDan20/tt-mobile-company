@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technical Repair Services | The TT Mobile Company</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0f172a;
+            --secondary: #2563eb;
+            --accent: #f59e0b;
+            --bg-light: #f8fafc;
+            --text-dark: #0f172a;
+            --text-muted: #64748b;
+            --font-headings: 'Poppins', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: var(--font-body);
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        h1, h2, h3 { font-family: var(--font-headings); font-weight: 700; }
+        header {
+            background-color: var(--primary);
+            color: #ffffff;
+            padding: 15px 5%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .logo-area {
+            font-family: var(--font-headings);
+            font-size: 22px;
+            font-weight: 700;
+            color: #ffffff;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .logo-area span { color: var(--secondary); }
+        nav { display: flex; gap: 20px; }
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        nav a:hover, nav a.active { color: var(--secondary); }
+        .search-container { display: flex; align-items: center; }
+        .search-bar {
+            padding: 8px 12px;
+            border-radius: 6px 0 0 6px;
+            border: none;
+            outline: none;
+            width: 200px;
+        }
+        .search-btn {
+            background-color: var(--secondary);
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 0 6px 6px 0;
+            cursor: pointer;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+            flex: 1;
+        }
+        .section-title {
+            font-size: 28px;
+            margin-bottom: 25px;
+            text-align: center;
+            position: relative;
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background-color: var(--secondary);
+            margin: 8px auto 0 auto;
+            border-radius: 2px;
+        }
+        .grid-layout {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+        .card {
+            background: #ffffff;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+        .form-container {
+            background: #ffffff;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+        .form-group { margin-bottom: 20px; text-align: left; }
+        .form-group label { display: block; font-weight: 500; margin-bottom: 5px; font-size: 14px; }
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%; padding: 10px; border: 1px solid #cbd5e1; border-radius: 6px; font-family: var(--font-body); font-size: 15px;
+        }
+        .cta-btn {
+            display: inline-block;
+            background-color: var(--secondary);
+            color: white;
+            padding: 12px 28px;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 8px;
+            width: 100%;
+            border: none;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+        .cta-btn:hover { background-color: #1d4ed8; }
+        footer {
+            background-color: var(--primary);
+            color: #94a3b8;
+            padding: 40px 5% 20px 5%;
+            font-size: 14px;
+            margin-top: auto;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .footer-col h4 { color: #ffffff; margin-bottom: 15px; }
+        .footer-col ul { list-style: none; }
+        .footer-col ul li { margin-bottom: 8px; }
+        .footer-col ul li a { color: #94a3b8; text-decoration: none; }
+        .footer-bottom {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #334155;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-area">TT <span>Mobile</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="aboutus.html">About Us</a>
+            <a href="products.html">Products</a>
+            <a href="services.html" class="active">Services</a>
+            <a href="contactus.html">Contact Us</a>
+        </nav>
+        <div class="search-container">
+            <input type="text" class="search-bar" placeholder="Search...">
+            <button class="search-btn">Go</button>
+        </div>
+    </header>
+
+    <div class="container">
+        <h2 class="section-title">Professional Technical Solutions</h2>
+        
+        <div class="grid-layout">
+            <div class="card">
+                <h3>Malware Removal</h3>
+                <p>Complete background isolation analysis, virus threat destruction, and persistent firmware security configuration patches.</p>
+            </div>
+            <div class="card">
+                <h3>Software Repair</h3>
+                <p>Comprehensive OS reinstallation pipelines, system error recovery, and user database backups.</p>
+            </div>
+            <div class="card">
+                <h3>Device Maintenance</h3>
+                <p>Internal thermal paste updates, component testing pipelines, and physical cleaning protocols.</p>
+            </div>
+        </div>
+
+        <h2 class="section-title" style="margin-top: 50px;">Book a Repair Appointment</h2>
+        <div class="form-container">
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="client-name">Full Name</label>
+                    <input type="text" id="client-name" required placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                    <label for="client-email">Email Address</label>
+                    <input type="email" id="client-email" required placeholder="johndoe@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="service-type">Required Service Track</label>
+                    <select id="service-type" required>
+                        <option value="">-- Choose an Option --</option>
+                        <option value="malware">Malware Removal & Verification</option>
+                        <option value="software">Software Diagnostics / Repair</option>
+                        <option value="hardware">Hardware Repair / Component Swaps</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="issue-description">Device Brand & Issue Details</label>
+                    <textarea id="issue-description" rows="4" required placeholder="Please state your device model type and detail the symptoms encountered..."></textarea>
+                </div>
+                <button type="submit" class="cta-btn">Submit Booking Intake</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>The TT Mobile Company</h4>
+                <p>Transitioning technical excellence from local service bays straight to your web browser window.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <p>Email: support@thettmobilecompany.com</p>
+                <p>Phone: +1 (868) 555-4663</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 The TT Mobile Company. All Rights Reserved. Fully compliant with local e-commerce regulations.
+        </div>
+    </footer>
+
+</body>
+</html>

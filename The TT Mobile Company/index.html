@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The TT Mobile Company | Phones, Laptops & Repairs</title>
+    <meta name="description" content="Buy phones, laptops and accessories. Professional malware removal and software repair services.">
+    <meta name="keywords" content="smartphones, laptops, repairs, malware removal, software support, technology store">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    
+    <!-- EMBEDDED CSS TO GUARANTEE STRUCTURE AND COLOURS -->
+    <style>
+        :root {
+            --primary: #0f172a;
+            --secondary: #2563eb;
+            --accent: #f59e0b;
+            --bg-light: #f8fafc;
+            --text-dark: #0f172a;
+            --text-muted: #64748b;
+            --font-headings: 'Poppins', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        h1, h2, h3 { font-family: var(--font-headings); font-weight: 700; }
+
+        header {
+            background-color: var(--primary);
+            color: #ffffff;
+            padding: 15px 5%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo-area {
+            font-family: var(--font-headings);
+            font-size: 22px;
+            font-weight: 700;
+            color: #ffffff;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .logo-area span { color: var(--secondary); }
+
+        nav { display: flex; gap: 20px; }
+
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover, nav a.active { color: var(--secondary); }
+
+        .search-container { display: flex; align-items: center; }
+
+        .search-bar {
+            padding: 8px 12px;
+            border-radius: 6px 0 0 6px;
+            border: none;
+            outline: none;
+            width: 200px;
+        }
+
+        .search-btn {
+            background-color: var(--secondary);
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 0 6px 6px 0;
+            cursor: pointer;
+        }
+
+        .hero-banner {
+            background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.85)), url('https://images.unsplash.com/photo-1563986768609-322da13575f3?q=80&w=1200') center/cover no-repeat;
+            color: white;
+            padding: 60px 5%;
+            text-align: center;
+        }
+
+        .hero-banner h1 { font-size: 36px; margin-bottom: 15px; }
+
+        .hero-banner p {
+            font-size: 18px;
+            color: #cbd5e1;
+            max-width: 600px;
+            margin: 0 auto 25px auto;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+            flex: 1;
+        }
+
+        .section-title {
+            font-size: 28px;
+            margin-bottom: 25px;
+            text-align: center;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background-color: var(--secondary);
+            margin: 8px auto 0 auto;
+            border-radius: 2px;
+        }
+
+        .grid-layout {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background-color: var(--secondary);
+            color: white;
+            padding: 12px 28px;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 8px;
+            transition: background 0.3s ease, transform 0.2s ease;
+        }
+
+        .cta-btn:hover {
+            background-color: #1d4ed8;
+            transform: translateY(-2px);
+        }
+
+        .card {
+            background: #ffffff;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover { transform: translateY(-5px); }
+
+        .reviews-container {
+            background: #ffffff;
+            border-radius: 10px;
+            padding: 30px 20px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+
+        .review-item {
+            border-bottom: 1px solid #e2e8f0;
+            padding: 15px 0;
+        }
+
+        .review-item:last-child { border-bottom: none; }
+
+        .stars { color: var(--accent); }
+
+        footer {
+            background-color: var(--primary);
+            color: #94a3b8;
+            padding: 40px 5% 20px 5%;
+            font-size: 14px;
+            margin-top: auto;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-col h4 { color: #ffffff; margin-bottom: 15px; }
+
+        .footer-col ul { list-style: none; }
+
+        .footer-col ul li { margin-bottom: 8px; }
+
+        .footer-col ul li a { color: #94a3b8; text-decoration: none; }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #334155;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-area">TT <span>Mobile</span></div>
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="aboutus.html">About Us</a>
+            <a href="products.html">Products</a>
+            <a href="services.html">Services</a>
+            <a href="contactus.html">Contact Us</a>
+        </nav>
+        <div class="search-container">
+            <input type="text" class="search-bar" placeholder="Search...">
+            <button class="search-btn">Go</button>
+        </div>
+    </header>
+
+    <section class="hero-banner">
+        <h1>Your All-In-One Technology Partner</h1>
+        <p>Premium smartphones, high-performance laptops, accessories, and expert tech repair solutions delivered directly to you.</p>
+        <a href="products.html" class="cta-btn">Shop Our Devices</a>
+    </section>
+
+    <div class="container">
+        <h2 class="section-title">Why Choose Us</h2>
+        <div class="grid-layout">
+            <div class="card">
+                <h3>Quality Devices</h3>
+                <p>We stock affordable and high-performance options for students, home users, and businesses alike.</p>
+            </div>
+            <div class="card">
+                <h3>Certified Tech Support</h3>
+                <p>Expert technicians specializing in clean virus removals, data restoration, and immediate system tuneups.</p>
+            </div>
+            <div class="card">
+                <h3>Secure Transactions</h3>
+                <p>Fully certified encryption pathways prioritizing customer data protection and safe digital transactions.</p>
+            </div>
+        </div>
+
+        <h2 class="section-title">Latest Customer Feedback</h2>
+        <div class="reviews-container">
+            <div class="review-item">
+                <div class="stars">★★★★★</div>
+                <p><strong>"Fast malware cleanup! My laptop runs like it is brand new again. Exceptional turnaround service."</strong></p>
+                <small>— J. Ali, San Fernando</small>
+            </div>
+            <div class="review-item">
+                <div class="stars">★★★★★</div>
+                <p><strong>"Super straightforward process ordering a replacement device online. Smooth checkout steps."</strong></p>
+                <small>— M. Persad, Port of Spain</small>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>The TT Mobile Company</h4>
+                <p>Transitioning technical excellence from local service bays straight to your web browser window.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="services.html">Services</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <p>Email: support@thettmobilecompany.com</p>
+                <p>Phone: +1 (868) 555-4663</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 The TT Mobile Company. All Rights Reserved. Fully compliant with local e-commerce regulations.
+        </div>
+    </footer>
+
+</body>
+</html>

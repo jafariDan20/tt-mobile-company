@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | The TT Mobile Company</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0f172a;
+            --secondary: #2563eb;
+            --accent: #f59e0b;
+            --bg-light: #f8fafc;
+            --text-dark: #0f172a;
+            --text-muted: #64748b;
+            --font-headings: 'Poppins', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: var(--font-body);
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        h1, h2, h3 { font-family: var(--font-headings); font-weight: 700; }
+        header {
+            background-color: var(--primary);
+            color: #ffffff;
+            padding: 15px 5%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .logo-area {
+            font-family: var(--font-headings);
+            font-size: 22px;
+            font-weight: 700;
+            color: #ffffff;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .logo-area span { color: var(--secondary); }
+        nav { display: flex; gap: 20px; }
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        nav a:hover, nav a.active { color: var(--secondary); }
+        .search-container { display: flex; align-items: center; }
+        .search-bar {
+            padding: 8px 12px;
+            border-radius: 6px 0 0 6px;
+            border: none;
+            outline: none;
+            width: 200px;
+        }
+        .search-btn {
+            background-color: var(--secondary);
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 0 6px 6px 0;
+            cursor: pointer;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+            flex: 1;
+        }
+        .section-title {
+            font-size: 28px;
+            margin-bottom: 25px;
+            text-align: center;
+            position: relative;
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background-color: var(--secondary);
+            margin: 8px auto 0 auto;
+            border-radius: 2px;
+        }
+        .card {
+            background: #ffffff;
+            border-radius: 10px;
+            padding: 40px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+        footer {
+            background-color: var(--primary);
+            color: #94a3b8;
+            padding: 40px 5% 20px 5%;
+            font-size: 14px;
+            margin-top: auto;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .footer-col h4 { color: #ffffff; margin-bottom: 15px; }
+        .footer-col ul { list-style: none; }
+        .footer-col ul li { margin-bottom: 8px; }
+        .footer-col ul li a { color: #94a3b8; text-decoration: none; }
+        .footer-bottom {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #334155;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-area">TT <span>Mobile</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="aboutus.html" class="active">About Us</a>
+            <a href="products.html">Products</a>
+            <a href="services.html">Services</a>
+            <a href="contactus.html">Contact Us</a>
+        </nav>
+        <div class="search-container">
+            <input type="text" class="search-bar" placeholder="Search...">
+            <button class="search-btn">Go</button>
+        </div>
+    </header>
+
+    <div class="container">
+        <h2 class="section-title">Our Story & Mission</h2>
+        <div class="card">
+            <p style="margin-bottom: 20px; font-size: 17px;">
+                <strong>The TT Mobile Company</strong> successfully transitioned from a traditional brick-and-mortar storefront down to a modern click-and-mortar enterprise. We aim to reliably connect tech users throughout the nation with access to quality computer systems, accessories, and expert device solutions.
+            </p>
+            <p style="margin-bottom: 20px; font-size: 17px;">
+                Whether you are a student working with a limited baseline budget, a professional deploying enterprise workstations, or a residential client struggling against system virus threats, our system architecture parameters provide immediate hardware selections alongside software recovery paths.
+            </p>
+            <p style="font-size: 17px;">
+                We operate cleanly within the structural definitions established under the local <em>Data Protection Act</em> and <em>Computer Misuse Act</em>, ensuring your consumer identity records and structural network transactions remain strictly fortified.
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>The TT Mobile Company</h4>
+                <p>Transitioning technical excellence from local service bays straight to your web browser window.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="services.html">Services</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <p>Email: support@thettmobilecompany.com</p>
+                <p>Phone: +1 (868) 555-4663</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 The TT Mobile Company. All Rights Reserved. Fully compliant with local e-commerce regulations.
+        </div>
+    </footer>
+
+</body>
+</html>

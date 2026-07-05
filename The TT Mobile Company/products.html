@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products Catalog | The TT Mobile Company</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0f172a;
+            --secondary: #2563eb;
+            --accent: #f59e0b;
+            --bg-light: #f8fafc;
+            --text-dark: #0f172a;
+            --text-muted: #64748b;
+            --font-headings: 'Poppins', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: var(--font-body);
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        h1, h2, h3 { font-family: var(--font-headings); font-weight: 700; }
+        header {
+            background-color: var(--primary);
+            color: #ffffff;
+            padding: 15px 5%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .logo-area {
+            font-family: var(--font-headings);
+            font-size: 22px;
+            font-weight: 700;
+            color: #ffffff;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .logo-area span { color: var(--secondary); }
+        nav { display: flex; gap: 20px; }
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        nav a:hover, nav a.active { color: var(--secondary); }
+        .search-container { display: flex; align-items: center; }
+        .search-bar {
+            padding: 8px 12px;
+            border-radius: 6px 0 0 6px;
+            border: none;
+            outline: none;
+            width: 200px;
+        }
+        .search-btn {
+            background-color: var(--secondary);
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 0 6px 6px 0;
+            cursor: pointer;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+            flex: 1;
+        }
+        .section-title {
+            font-size: 28px;
+            margin-bottom: 25px;
+            text-align: center;
+            position: relative;
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background-color: var(--secondary);
+            margin: 8px auto 0 auto;
+            border-radius: 2px;
+        }
+        .grid-layout {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+        .card {
+            background: #ffffff;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+        .card:hover { transform: translateY(-5px); }
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        .price-tag {
+            font-weight: 700;
+            color: var(--secondary);
+            font-size: 18px;
+            display: block;
+            margin-bottom: 15px;
+        }
+        .secondary-btn {
+            display: inline-block;
+            background-color: transparent;
+            border: 2px solid var(--secondary);
+            color: var(--secondary);
+            padding: 8px 16px;
+            text-decoration: none;
+            font-weight: 500;
+            border-radius: 6px;
+            font-size: 14px;
+            transition: all 0.3s ease;
+            width: 100%;
+            cursor: pointer;
+        }
+        .secondary-btn:hover {
+            background-color: var(--secondary);
+            color: white;
+        }
+        footer {
+            background-color: var(--primary);
+            color: #94a3b8;
+            padding: 40px 5% 20px 5%;
+            font-size: 14px;
+            margin-top: auto;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .footer-col h4 { color: #ffffff; margin-bottom: 15px; }
+        .footer-col ul { list-style: none; }
+        .footer-col ul li { margin-bottom: 8px; }
+        .footer-col ul li a { color: #94a3b8; text-decoration: none; }
+        .footer-bottom {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #334155;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-area">TT <span>Mobile</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="aboutus.html">About Us</a>
+            <a href="products.html" class="active">Products</a>
+            <a href="services.html">Services</a>
+            <a href="contactus.html">Contact Us</a>
+        </nav>
+        <div class="search-container">
+            <input type="text" class="search-bar" placeholder="Search...">
+            <button class="search-btn">Go</button>
+        </div>
+    </header>
+
+    <div class="container">
+        <h2 class="section-title">Explore Devices & Accessories</h2>
+        
+        <div class="grid-layout">
+            <!-- Smartphone Item -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=400" alt="Flagship smartphone device screen profile">
+                <h3>Flagship Smartphone</h3>
+                <p>Affordable device offering high clarity cameras and clean security processing arrays.</p>
+                <span class="price-tag">$4,500 TTD</span>
+                <button class="secondary-btn">Add to Cart</button>
+            </div>
+
+            <!-- Laptop Item (FIXED LINK) -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?q=80&w=400" alt="Modern aluminum body professional laptop system open view">
+                <h3>Pro Business Laptop</h3>
+                <p>Equipped with expansive RAM capacities optimized for multitasking and business operations.</p>
+                <span class="price-tag">$6,200 TTD</span>
+                <button class="secondary-btn">Add to Cart</button>
+            </div>
+
+            <!-- Tablets Item -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?q=80&w=400" alt="Touchscreen multimedia display digital tablet grid layout">
+                <h3>Media Student Tablet</h3>
+                <p>Lightweight form factor coupled with optimized battery cycles ideal for long hours of study.</p>
+                <span class="price-tag">$2,100 TTD</span>
+                <button class="secondary-btn">Add to Cart</button>
+            </div>
+
+            <!-- Accessories Item -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?q=80&w=400" alt="Wireless studio acoustics audio system layout">
+                <h3>Wireless Audio Pro</h3>
+                <p>Deep passive sound isolation drivers optimized for call operations and distraction-free work environments.</p>
+                <span class="price-tag">$850 TTD</span>
+                <button class="secondary-btn">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>The TT Mobile Company</h4>
+                <p>Transitioning technical excellence from local service bays straight to your web browser window.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <p>Email: support@thettmobilecompany.com</p>
+                <p>Phone: +1 (868) 555-4663</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 The TT Mobile Company. All Rights Reserved. Fully compliant with local e-commerce regulations.
+        </div>
+    </footer>
+
+</body>
+</html>
